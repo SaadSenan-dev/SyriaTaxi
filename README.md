@@ -21,19 +21,6 @@ A clean, feature-complete mobile taxi booking application built with Flutter. Sy
 
 ---
 
-## Screenshots
-
-| Home (Map) | Order Now | History |
-|---|---|---|
-| _placeholder_ | _placeholder_ | _placeholder_ |
-
-| Wallet | Settings | Sidebar |
-|---|---|---|
-| _placeholder_ | _placeholder_ | _placeholder_ |
-
-> Replace placeholders with actual device screenshots.
-
----
 
 ## Tech Stack
 
